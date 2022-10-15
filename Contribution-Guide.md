@@ -1,4 +1,4 @@
-# Welcome to the CreativeCodingExamples Contribution Guide!
+Welcome to the CreativeCodingExamples Contribution Guide!
 
 If you want to add your creative artwork into website you can easily do that in just few steps
 
